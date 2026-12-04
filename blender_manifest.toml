@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "legacy_gpu_support"
+version = "1.0.0"
+name = "Legacy GPU Selection & Stability Fix"
+tagline = "Crash-free hybrid selection and stability safeguards for legacy GPUs"
+maintainer = "RislaeD"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
